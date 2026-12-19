@@ -1,21 +1,21 @@
 {
-  "versionCode": 12,
-  "versionName": "1.0.11",
+  "versionCode": 13,
+  "versionName": "1.0.12",
   "updateUrl": "https://github.com/afs-dev-sdm1/sdm-update/releases/download/v1.0.11/SDM.V1.0.11.apk",
-  "releaseNotes": "• New version 1.0.11 beta update is ready! \n• Movies downloading functionality added. \n• No seek fixed. \n• ADDED MOVIES STREAMING.",
+  "releaseNotes": "• New version 1.0.11 beta update is ready! \n• Fixed App Crashing. \n• Updated the yt downlodes. \n• releses will be smaller in size.",
   "isForceUpdate": false,
   "splits": {
     "arm64-v8a": {
-      "url": "https://github.com/afs-dev-sdm1/sdm-update/releases/download/v1.0.11/SDM.V1.0.11.apk",
-      "size": "65 MB"
+      "url": "https://github.com/afs-dev-sdm1/sdm-update/releases/download/v1.0.12/app-arm64-v8a-release.apk",
+      "size": "59 MB"
     },
     "armeabi-v7a": {
-      "url": "https://github.com/afs-dev-sdm1/sdm-update/releases/download/v1.0.11/SDM.V1.0.11.apk",
+      "url": "https://github.com/afs-dev-sdm1/sdm-update/releases/download/v1.0.12/app-armeabi-v7a-release.apk",
       "size": "58 MB"
     },
     "universal": {
-      "url": "https://github.com/afs-dev-sdm1/sdm-update/releases/download/v1.0.11/SDM.V1.0.11.apk",
-      "size": "115 MB"
+      "url": "https://github.com/afs-dev-sdm1/sdm-update/releases/download/v1.0.12/app-universal-release.apk",
+      "size": "82 MB"
     }
   }
 }
