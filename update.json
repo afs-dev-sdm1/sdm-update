@@ -2,7 +2,7 @@
   "versionCode": 13,
   "versionName": "1.0.12",
   "updateUrl": "https://github.com/afs-dev-sdm1/sdm-update/releases/download/v1.0.11/SDM.V1.0.11.apk",
-  "releaseNotes": "• New version 1.0.11 beta update is ready! \n• Fixed App Crashing. \n• Updated the yt downlodes. \n• releses will be smaller in size.",
+  "releaseNotes": "• New version 1.0.12 beta update is ready! \n• Fixed App Crashing. \n• Updated the yt downlodes. \n• releses will be smaller in size.",
   "isForceUpdate": false,
   "splits": {
     "arm64-v8a": {
